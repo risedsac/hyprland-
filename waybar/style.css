@@ -1,0 +1,205 @@
+/* ---------- 通用重置 ---------- */
+* {
+  border: none;
+  border-radius: 0;
+  min-height: 10px;
+  font-family: JetBrainsMono Nerd Font;
+  font-size: 15px;
+  padding: 0.5px 2px;
+}
+
+window#waybar {
+  background: rgba(34, 36, 54, 0.6);
+}
+
+window#waybar.hidden {
+  opacity: 0.5;
+}
+
+/* ---------- workspaces ---------- */
+#workspaces {
+  background-color: transparent;
+}
+
+#workspaces button {
+  all: initial;
+  min-width: 0;
+  box-shadow: inset 0 -3px transparent;
+  padding: 3px 12px;
+  margin: 6px 3px;
+  border-radius: 4px;
+  background-color: #1e1e2e;
+  color: #cdd6f4;
+}
+
+
+#workspaces button.occupied {
+  color: #A6E3A1;
+}
+
+#workspaces button.active {
+  color: #1e1e2e;
+  background-color: #cdd6f4;
+}
+
+#workspaces button:hover {
+  box-shadow: inherit;
+  text-shadow: inherit;
+  color: #1e1e2e;
+  background-color: #cdd6f4;
+}
+
+#workspaces button.urgent {
+  background-color: #f38ba8;
+}
+
+/* ---------- 左侧/中间模块（统一大锅饭） ---------- */
+#memory,
+#custom-power,
+#battery,
+#backlight,
+#wireplumber,
+#network,
+#clock,
+#idle_inhibitor,
+#pulseaudio,
+#mpris,
+#taskbar {
+  border-radius: 4px;
+  margin: 6px 3px;
+  padding: 3px 12px;
+  background-color: #1e1e2e;
+  color: #181825;
+}
+
+/* ---------- 单独给每个模块保留原来的彩色 ---------- */
+#memory {
+  background-color: #fab387;
+}
+
+#battery {
+  background-color: #f38ba8;
+}
+
+#battery.warning,
+#battery.critical,
+#battery.urgent {
+  background-color: #ff0000;
+  color: #FFFF00;
+}
+
+#battery.charging {
+  background-color: #a6e3a1;
+  color: #181825;
+}
+
+#backlight {
+  background-color: #fab387;
+}
+
+#wireplumber {
+  background-color: #f9e2af;
+}
+
+#network {
+  background-color: #94e2d5;
+  padding-right: 17px;
+}
+
+#clock {
+  background-color: #cba6f7;
+}
+
+#custom-power {
+  background-color: #f2cdcd;
+  margin-right: 6px;
+}
+
+/* ---------- 托盘区域：只改这里 ---------- */
+/* #tray { */
+/*   background: transparent; */
+/*    关键：彻底透明 */
+/*   border-radius: 4px; */
+/*   margin: 6px 3px; */
+/*   padding: 6px 12px; */
+/*   color: #181825; */
+/*    图标颜色保持可读 */
+/* } */
+
+/* ---------- 任务栏（胶囊）也透明 ---------- */
+#taskbar {
+  background: transparent;
+  /* 玻璃胶囊消失 */
+  border-radius: 14px;
+  margin: 6px 8px;
+  padding: 4px 6px;
+  /* 下面这行删掉就没有阴影了，想留也可以 */
+  /* box-shadow: 0 2px 8px rgba(0,0,0,0.25); */
+}
+
+#taskbar button {
+  padding: 6px;
+  margin: 0 3px;
+  border-radius: 10px;
+  background: transparent;
+  transition: all 0.25s cubic-bezier(0.05, 0.7, 0.1, 1);
+}
+
+#taskbar button:hover {
+  background: rgba(137, 180, 250, 0.15);
+  box-shadow: 0 0 8px rgba(137, 180, 250, 0.45);
+}
+
+#taskbar button.active {
+  background: rgba(137, 180, 250, 0.35);
+  color: #161320;
+  box-shadow: 0 0 12px rgba(137, 180, 250, 0.65);
+}
+
+#taskbar button:first-child {
+  margin-left: 0;
+}
+
+#taskbar button:last-child {
+  margin-right: 0;
+}
+
+/* ---------- 其余小元素 ---------- */
+#custom-logo {
+  padding-right: 7px;
+  padding-left: 7px;
+  margin-left: 5px;
+  font-size: 15px;
+  border-radius: 8px 0 0 8px;
+  color: #1793d1;
+}
+
+tooltip {
+  border-radius: 8px;
+  padding: 15px;
+  background-color: #131822;
+}
+
+tooltip label {
+  padding: 5px;
+  background-color: #131822;
+}
+
+#idle_inhibitor {
+  background: #B5E8E0;
+  min-width: 10px;
+  padding-right: 15px;
+}
+
+#pulseaudio {
+  color: #1A1826;
+  background: #F5E0DC;
+
+}
+
+#mpris {
+  font-size: 20px;
+  color: #89B4FA;
+  background: #161320;
+  padding-right: 17px;
+}
